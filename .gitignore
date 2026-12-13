@@ -1,0 +1,6 @@
+env.txt
+cookies.txt
+.env
+creds.json
+session/
+node_modules/
